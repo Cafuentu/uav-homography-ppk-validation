@@ -1,0 +1,45 @@
+# Raw imagery (distributed via Google Drive — see README)
+images/
+*.JPG
+*.jpg
+*.DNG
+*.dng
+
+# GNSS raw files
+*.MRK
+*.RTB
+*.obs
+*.nav
+*.pos
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# PyTorch hub cache (XFeat model weights)
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~

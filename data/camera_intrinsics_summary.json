@@ -1,0 +1,31 @@
+{
+  "K": [
+    [
+      3692.1435512000003,
+      0.0,
+      2698.1450231999997
+    ],
+    [
+      0.0,
+      3692.1435512000003,
+      1548.8967276
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist_coeffs": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_width": 5472,
+  "image_height": 3078,
+  "source": "xmp-dewarpdata",
+  "confidence": "high",
+  "notes": "DewarpFlag=1: im\u00e1genes ya dewarpeadas; dist_coeffs=0 es correcto. cx/cy son offsets desde centro imagen seg\u00fan DewarpData DJI. Dimensiones reales: 5472x3078 (recorte 16:9)."
+}

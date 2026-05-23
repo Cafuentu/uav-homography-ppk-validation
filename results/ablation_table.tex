@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Pipeline ablation results over 20 consecutive pairs of Vuelo 2.
+All configurations use PROSAC, Lowe ratio 0.85, reproj.\ threshold 3.0\,px.
+$\Delta_{xy}^{\text{med}}$ = median horizontal error [m];
+$\Delta_{xy}^{\text{med}}|_{n_z}$ = same restricted to $n_z>0.95$;
+$f_{\!<3\text{m}}$ = fraction of valid pairs with $\Delta_{xy}<3$\,m.}
+\label{tab:ablation_praga_v2}
+\begin{tabular}{lcccccc}
+\toprule
+Config & $N_{\text{ok}}$ & $N_{n_z>0.95}$ & $\Delta_{xy}^{\text{med}}$ & $\Delta_{xy}^{\text{med}}|_{n_z}$ & $f_{\!<3\text{m}}|_{n_z}$ & $n_z^{\text{med}}$ \\\\
+ & /20 & /20 & [m] & [m] & [\%] & \\\\
+\midrule
+\texttt{ORB-BF-PR} & 20/20 & 7/20 & 28.60 & 6.50 & 29 & 0.670 \\
+\texttt{ORB-BF-GMS-PR} & 20/20 & 7/20 & 48.58 & 6.53 & 14 & 0.885 \\
+\texttt{ORB-FL-PR} & 20/20 & 6/20 & 24.72 & 3.51 & 17 & 0.609 \\
+\texttt{ORB-FL-GMS-PR} & 20/20 & 11/20 & 30.48 & 7.05 & 18 & 0.967 \\
+\texttt{ORB-HN-PR} & 20/20 & 4/20 & 126.68 & 4.77 & 25 & 0.573 \\
+\texttt{ORB-HN-GMS-PR} & 20/20 & 7/20 & 53.52 & 6.49 & 14 & 0.571 \\
+\texttt{XF-BF-PR} & 20/20 & 15/20 & 5.91 & 3.58 & 40 & 0.992 \\
+\texttt{XF-BF-GMS-PR} & 20/20 & 11/20 & 7.81 & 2.62 & 55 & 0.965 \\
+\bottomrule
+\end{tabular}
+\end{table}
